@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/credito_pf_completo-mcp",
+  "title": "Análise de Crédito PF Completa",
+  "description": "Full consumer credit analysis from a CPF: registration data, score, delinquencies, and history. Plat",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/credito_pf_completo-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_credito_pf_completo"
+    }
+  ]
+}
